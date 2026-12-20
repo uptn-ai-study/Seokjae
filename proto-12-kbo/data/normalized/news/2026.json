@@ -1,6 +1,6 @@
 {
  "season": 2026,
- "generatedAt": "2026-12-19T21:11:09.911Z",
+ "generatedAt": "2026-12-20T21:25:26.991Z",
  "asOf": "20261108",
  "window": {
   "days": 3,
@@ -95,21 +95,23 @@
   {
    "teamId": "LG",
    "teamName": "LG",
-   "articleCount": 17,
-   "countedArticles": 9,
-   "singleTeamArticles": 9,
-   "multiTeamArticles": 8,
+   "articleCount": 19,
+   "countedArticles": 10,
+   "singleTeamArticles": 10,
+   "multiTeamArticles": 9,
    "posArticles": 1,
-   "negArticles": 0,
+   "negArticles": 1,
    "neuArticles": 8,
    "positiveScore": 4,
-   "negativeScore": 0,
-   "netScore": 4,
+   "negativeScore": 2,
+   "netScore": 2,
    "topPositiveKeywords": [
     "MVP"
    ],
-   "topNegativeKeywords": [],
-   "summary": "단일 팀 기사 9건 기준 (긍정 1 · 부정 0). 여러 팀 언급 8건은 중립(참고). 긍정 키워드: MVP.",
+   "topNegativeKeywords": [
+    "위기"
+   ],
+   "summary": "단일 팀 기사 10건 기준 (긍정 1 · 부정 1). 여러 팀 언급 9건은 중립(참고). 긍정 키워드: MVP. 부정 키워드: 위기.",
    "articles": [
     {
      "title": "[1년전 오늘] LG 구광모 회장, 한국시리즈 MVP 김현수 롤렉스 선물… 우승 전통 계승",
@@ -118,6 +120,16 @@
      "publishedAt": "2026-11-07T08:00:00.000Z",
      "label": "pos",
      "score": 4,
+     "reason": "",
+     "multiTeam": false
+    },
+    {
+     "title": "\"MLB 선수들 한국 KBO로 몰려드나\"…트리스탄 벡 LG행, 美 매체도 주목→노사 갈등·직장폐쇄 위기 속 \"아시아 대탈출 시작될 수도\"",
+     "outlet": "엑스포츠뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVQklkeU1FYUV4aEJyTXBQdXRobnpQU3BMa3F6WDlQcVNKMEVnZ1BxNGJERm80d0RLdFdFTWJlU1lJaEtxV0tIUW9JVzFzWTIxTHVYZw?oc=5",
+     "publishedAt": "2026-11-07T08:00:00.000Z",
+     "label": "neg",
+     "score": -2,
      "reason": "",
      "multiTeam": false
     },
@@ -152,9 +164,9 @@
      "multiTeam": false
     },
     {
-     "title": "153㎞ 강속구 여전한데, 탈삼진은 뚝…LG 야심차게 잡은 초대어, KBO에선 달라질까",
-     "outlet": "조선일보",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeDBGdVhnMU85ZC1qZl85YXBzNGl4c1JzQzByejl5aFYwOXhLOVVabnA2OHdDOUFfSUphMm1iVFlmcnlFZHBDVGw0NWtLOURSLS04MXJkOWhGRGZnSlBsbFdfSUpUcGlaTDVkdXFjeDlGaFRTYVd4eUw1SmluN3pZMzZ5aw?oc=5",
+     "title": "158km 현역 빅리거 영입한 염경엽 감독 \"내가 LG서 뽑은 투수 중 가장 좋다\"",
+     "outlet": "일간스포츠",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZYmhfVm95bFFMVlhHaUwxZlVoc3R3VUVIa1BqakFlUjFIZE10RUpFMkY2V3kzZmQ3dVRYTUM1S1l0azhkSVZEU09SdnkzcEloa1ktTV9DZlJRN0U?oc=5",
      "publishedAt": "2026-11-06T08:00:00.000Z",
      "label": "neu",
      "score": 0,
@@ -162,9 +174,9 @@
      "multiTeam": false
     },
     {
-     "title": "158km 현역 빅리거 영입한 염경엽 감독 \"내가 LG서 뽑은 투수 중 가장 좋다\"",
-     "outlet": "일간스포츠",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ZYmhfVm95bFFMVlhHaUwxZlVoc3R3VUVIa1BqakFlUjFIZE10RUpFMkY2V3kzZmQ3dVRYTUM1S1l0azhkSVZEU09SdnkzcEloa1ktTV9DZlJRN0U?oc=5",
+     "title": "153㎞ 강속구 여전한데, 탈삼진은 뚝…LG 야심차게 잡은 초대어, KBO에선 달라질까",
+     "outlet": "조선일보",
+     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeDBGdVhnMU85ZC1qZl85YXBzNGl4c1JzQzByejl5aFYwOXhLOVVabnA2OHdDOUFfSUphMm1iVFlmcnlFZHBDVGw0NWtLOURSLS04MXJkOWhGRGZnSlBsbFdfSUpUcGlaTDVkdXFjeDlGaFRTYVd4eUw1SmluN3pZMzZ5aw?oc=5",
      "publishedAt": "2026-11-06T08:00:00.000Z",
      "label": "neu",
      "score": 0,
@@ -180,26 +192,16 @@
      "score": 0,
      "reason": "",
      "multiTeam": false
-    },
-    {
-     "title": "\"감독 하면서 제일 좋은 투수\" 염경엽 극찬...12승 톨허스트 교체 승부수도 있다",
-     "outlet": "조선일보",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaUVYdmRZUEZCSW1NMjIxVGVSNmFNS2FfLXhwUGJFWFVNelA2VWhIY29wMTE0VjdheUdnVXo2RjVNcTBfUzVLU1M2aUg0NzUzT3I4Z0xQY1FvUUJwSEZTc21QWGNnQVlTVlk0bTJPbkw3bUR3Zy1xVjN0c0VIU1RhYXpCMA?oc=5",
-     "publishedAt": "2026-11-06T08:00:00.000Z",
-     "label": "neu",
-     "score": 0,
-     "reason": "",
-     "multiTeam": false
     }
    ]
   },
   {
    "teamId": "OB",
    "teamName": "두산",
-   "articleCount": 28,
+   "articleCount": 27,
    "countedArticles": 13,
    "singleTeamArticles": 13,
-   "multiTeamArticles": 15,
+   "multiTeamArticles": 14,
    "posArticles": 1,
    "negArticles": 1,
    "neuArticles": 11,
@@ -212,7 +214,7 @@
    "topNegativeKeywords": [
     "수술"
    ],
-   "summary": "단일 팀 기사 13건 기준 (긍정 1 · 부정 1). 여러 팀 언급 15건은 중립(참고). 긍정 키워드: 복귀. 부정 키워드: 수술.",
+   "summary": "단일 팀 기사 13건 기준 (긍정 1 · 부정 1). 여러 팀 언급 14건은 중립(참고). 긍정 키워드: 복귀. 부정 키워드: 수술.",
    "articles": [
     {
      "title": "두산 떠나 빅리그로, TOS 수술까지 이겨냈다…37세에 메츠와 재계약",
@@ -300,18 +302,18 @@
    "teamId": "SK",
    "teamName": "SSG",
    "articleCount": 22,
-   "countedArticles": 11,
-   "singleTeamArticles": 11,
-   "multiTeamArticles": 11,
+   "countedArticles": 10,
+   "singleTeamArticles": 10,
+   "multiTeamArticles": 12,
    "posArticles": 0,
    "negArticles": 0,
-   "neuArticles": 11,
+   "neuArticles": 10,
    "positiveScore": 0,
    "negativeScore": 0,
    "netScore": 0,
    "topPositiveKeywords": [],
    "topNegativeKeywords": [],
-   "summary": "단일 팀 기사 11건 기준 (긍정 0 · 부정 0). 여러 팀 언급 11건은 중립(참고).",
+   "summary": "단일 팀 기사 10건 기준 (긍정 0 · 부정 0). 여러 팀 언급 12건은 중립(참고).",
    "articles": [
     {
      "title": "\"어떤 불이익도…\" 시즌 끝났는데 각서 쓴 3명의 선수들, 대체 무슨 이유로?",
@@ -354,16 +356,6 @@
      "multiTeam": false
     },
     {
-     "title": "\"이뻐 죽겠어, 너무 잘하잖아\" 국대 가서 이렇게 사랑받다니…스물셋 2루수 감격, 야구가 더 재밌어졌다 \"감독님이 정말 좋아해 주셔서\"",
-     "outlet": "이데일리",
-     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjRmFSQmFnLU9OTVlKMnZjVmpJZWtFOTVRNVFaRF9XWWpVOG5vZ0w5Q3Excm5wRl81TGVzbGNrQlM3UmtvR0tSODMzczVjUGR0bHBXejdKZ3JoaUJPdzh5NA?oc=5",
-     "publishedAt": "2026-11-06T08:00:00.000Z",
-     "label": "neu",
-     "score": 0,
-     "reason": "",
-     "multiTeam": false
-    },
-    {
      "title": "APBC 선발진은 우리가 책임질게… 그 최악의 팀 맞아? 감개무량 변신, 내년 기대감 커진다",
      "outlet": "SPOTV News",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1xeVJUNU5Iam9GVmVHd010RGhfV19jVmFtenY2SWdOLWdkQ1JOTjViUVk2ZHRoa0s5SVVRVG91ZTFBWkxObUpQdUhqYk91VWtKS0k2YkFMSHZtbUFNaC13NEEyaFl4ZDhya3habHM3bEI?oc=5",
@@ -385,8 +377,18 @@
     },
     {
      "title": "송성문 영입한 SD, 노시환에도 관심?…그런데 3루수 경쟁이 아니다, \"긍정적 영향 줄 수 있다\"",
-     "outlet": "조선일보",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMjVKaEg1cU1YQkZUNEZWS1Rtbk5HSWRlZ05RQi1pOGVSOGNVbUU2QmlCZDBwVUxJZkota1FxRkxZQmxYSzZJcW84TlZFWnFxa1JXVnhCNUtTN1NpOEFidy1nc1J2bnZZYTlUYWFwdDVhRFl0VG5FVFJ2b0hyeGJheFRTUFdFb0J3RVRJ?oc=5",
+     "outlet": "스포츠조선",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5uYTRqQ2Nsb0x0RjFEVGZYNmRzOGVKWkVRWUVUdGY4anQxbm1oSEtEWGxEX3N5a3pWcnp3VGpmYnhzQjI4NHBQUzNhRExRd19DZXRveFMtVW0yWnJxVjJLb0VkVlZyUjFxR2lsSzgyNTJWT3hZMmxFUWU1V2tsUQ?oc=5",
+     "publishedAt": "2026-11-06T08:00:00.000Z",
+     "label": "neu",
+     "score": 0,
+     "reason": "",
+     "multiTeam": false
+    },
+    {
+     "title": "치어리더 김현영, 청순한 얼굴에 그렇지 못한 핫 보디 [DA★]",
+     "outlet": "스포츠동아",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOemZRemhqSVU4WS12QmdNZ0Fxd3lSaDktU0d3b0R2akRrNkVaSE1ibjdWMlBHV2ZpMEpteVNFT24wbkhIb2dVNjh2Y1gyaUFJOTVSUTZ3NndIR2oxZVV5R2djeDhIQTFNRDJDR2RvM0QwWmxFendUZzhtdE9sVDVnNjVTQm8ySWQ5ZVJtVVY2NDhmQ3NGTk5vVmJwYTFDNU93bHZ5aGhBU0VwREdlR0xQOVVaMW8tUUlrY0JtSzUwbw?oc=5",
      "publishedAt": "2026-11-06T08:00:00.000Z",
      "label": "neu",
      "score": 0,
@@ -398,10 +400,10 @@
   {
    "teamId": "WO",
    "teamName": "키움",
-   "articleCount": 16,
+   "articleCount": 17,
    "countedArticles": 8,
    "singleTeamArticles": 8,
-   "multiTeamArticles": 8,
+   "multiTeamArticles": 9,
    "posArticles": 1,
    "negArticles": 1,
    "neuArticles": 6,
@@ -417,7 +419,7 @@
     "패배",
     "눈물"
    ],
-   "summary": "단일 팀 기사 8건 기준 (긍정 1 · 부정 1). 여러 팀 언급 8건은 중립(참고). 긍정 키워드: 홈런, 끝내기. 부정 키워드: 꼴찌, 패배, 눈물.",
+   "summary": "단일 팀 기사 8건 기준 (긍정 1 · 부정 1). 여러 팀 언급 9건은 중립(참고). 긍정 키워드: 홈런, 끝내기. 부정 키워드: 꼴찌, 패배, 눈물.",
    "articles": [
     {
      "title": "\"안우진·알칸타라 던져도 수비 못하면 팀은 져\" 5년 연속 꼴찌는 절대 안돼! 설종진 감독은 왜 수비를 강조했나",
@@ -470,9 +472,9 @@
      "multiTeam": false
     },
     {
-     "title": "\"돈 받고 야구하니까 더 책임감 있게!\"…'16억 슈퍼루키' 하현승, 이도류 도전은 말 아꼈다 [인천 현장]",
-     "outlet": "엑스포츠뉴스",
-     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rbUs5UGY4RGR3NFJVbmtpUEpoZlQzY0M4UFdWRkR0LXNVS1NCRHVaZnBxbTVUanBwVkpPbWlCaU5FUzhXN2xfZ2U2UF9jbkpJUXhTTg?oc=5",
+     "title": "'이럴수가' 한국 야구 대망신! 이정후·김혜성·김하성·송성문 전원 탈락 충격…日은 오타니·스즈키 2명 배출, 충격의 한일 격차",
+     "outlet": "스포탈코리아",
+     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPekZ4bEI0VXVpOFlYYWw3VGxOaUJCYWtaaUZLNjFIWVFsbWhyMWZkT2VKVDMyTFE5VGlMdDg3cEJZNnFDaWZSZ0pQNWgzcUU0MHZLdUY4TFQ1MEMwQkt5eXlMNEJGa1JYSjRnX0N4UGxEdDEwaE5oRFk5ZmkwcFBJMGxn?oc=5",
      "publishedAt": "2026-11-06T08:00:00.000Z",
      "label": "neu",
      "score": 0,
@@ -480,9 +482,9 @@
      "multiTeam": false
     },
     {
-     "title": "'이럴수가' 한국 야구 대망신! 이정후·김혜성·김하성·송성문 전원 탈락 충격…日은 오타니·스즈키 2명 배출, 충격의 한일 격차",
-     "outlet": "스포탈코리아",
-     "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPekZ4bEI0VXVpOFlYYWw3VGxOaUJCYWtaaUZLNjFIWVFsbWhyMWZkT2VKVDMyTFE5VGlMdDg3cEJZNnFDaWZSZ0pQNWgzcUU0MHZLdUY4TFQ1MEMwQkt5eXlMNEJGa1JYSjRnX0N4UGxEdDEwaE5oRFk5ZmkwcFBJMGxn?oc=5",
+     "title": "\"돈 받고 야구하니까 더 책임감 있게!\"…'16억 슈퍼루키' 하현승, 이도류 도전은 말 아꼈다 [인천 현장]",
+     "outlet": "엑스포츠뉴스",
+     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9rbUs5UGY4RGR3NFJVbmtpUEpoZlQzY0M4UFdWRkR0LXNVS1NCRHVaZnBxbTVUanBwVkpPbWlCaU5FUzhXN2xfZ2U2UF9jbkpJUXhTTg?oc=5",
      "publishedAt": "2026-11-06T08:00:00.000Z",
      "label": "neu",
      "score": 0,
@@ -504,38 +506,27 @@
   {
    "teamId": "SS",
    "teamName": "삼성",
-   "articleCount": 84,
-   "countedArticles": 39,
-   "singleTeamArticles": 39,
-   "multiTeamArticles": 45,
-   "posArticles": 10,
+   "articleCount": 79,
+   "countedArticles": 36,
+   "singleTeamArticles": 36,
+   "multiTeamArticles": 43,
+   "posArticles": 8,
    "negArticles": 2,
-   "neuArticles": 27,
-   "positiveScore": 40,
+   "neuArticles": 26,
+   "positiveScore": 28,
    "negativeScore": 4,
-   "netScore": 36,
+   "netScore": 24,
    "topPositiveKeywords": [
     "MVP",
     "4연승",
-    "부활",
-    "터졌다"
+    "부활"
    ],
    "topNegativeKeywords": [
     "부상",
     "고비"
    ],
-   "summary": "단일 팀 기사 39건 기준 (긍정 10 · 부정 2). 여러 팀 언급 45건은 중립(참고). 긍정 키워드: MVP, 4연승, 부활, 터졌다. 부정 키워드: 부상, 고비.",
+   "summary": "단일 팀 기사 36건 기준 (긍정 8 · 부정 2). 여러 팀 언급 43건은 중립(참고). 긍정 키워드: MVP, 4연승, 부활. 부정 키워드: 부상, 고비.",
    "articles": [
-    {
-     "title": "삼성 KS 1패 후 4연승으로 V9… 구자욱 MVP, 페덱 4이닝 세이브로 2026 한국시리즈 우승",
-     "outlet": "매일신문",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE51cnZWbHJrUWdNY3FFY3pWWnFZMU9sV3FkU2pleG81emlGSXpsc0NmV09aN2tiNmdsX21JTHdUdTJBb05YWDdHRHhETVllN2JGNWlTVEswMVR1ZzgwMzV2Y2Fn?oc=5",
-     "publishedAt": "2026-11-08T08:00:00.000Z",
-     "label": "pos",
-     "score": 10,
-     "reason": "",
-     "multiTeam": false
-    },
     {
      "title": "‘왕조의 귀환’ 삼성 12년만에 KS 우승…MVP는 캡틴 구자욱",
      "outlet": "동아일보",
@@ -605,6 +596,16 @@
      "score": 2,
      "reason": "",
      "multiTeam": false
+    },
+    {
+     "title": "부상도 꺾지 못한 삼성의 우승 열망…12년 만에 숙원 풀었다[KS]",
+     "outlet": "뉴스1",
+     "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Lal9OYWE1MG95Smd3TTJEYjBleWhMZkRoRzdkUHFOWG5EVjF5bTlRRTItMHZKSjVYbngzSHZSLW9UUV91QW1WQnU1S2g2alBQaEU2YnA3bw?oc=5",
+     "publishedAt": "2026-11-08T08:00:00.000Z",
+     "label": "neg",
+     "score": -2,
+     "reason": "",
+     "multiTeam": false
     }
    ]
   },
@@ -622,13 +623,13 @@
    "negativeScore": 0,
    "netScore": 14,
    "topPositiveKeywords": [
-    "역대급",
     "홈런",
+    "역대급",
     "1위",
     "폭발"
    ],
    "topNegativeKeywords": [],
-   "summary": "단일 팀 기사 11건 기준 (긍정 5 · 부정 0). 여러 팀 언급 6건은 중립(참고). 긍정 키워드: 역대급, 홈런, 1위, 폭발.",
+   "summary": "단일 팀 기사 11건 기준 (긍정 5 · 부정 0). 여러 팀 언급 6건은 중립(참고). 긍정 키워드: 홈런, 역대급, 1위, 폭발.",
    "articles": [
     {
      "title": "“이승엽 선배님 감사합니다, 내가 역대급으로 잘하면 항상…” 韓슈퍼스타 김도영 화답, 국민타자 56홈런 리스펙트[MD대전]",
@@ -642,9 +643,9 @@
     },
     {
      "title": "‘PS 4홈런→대표팀 2홈런’ 김도영, 너무 잘해서 더 아쉽다 “후련한 마음이 가장 커, KS는 안 봐요”",
-     "outlet": "중앙일보",
-     "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9yVVVrTHBOSDUxdVl5a2JBWFBIc0tnaTlHcDFlWGFCbEt0MTBoODZPYW5BOS1tWmZfSl9iaHZLczVBQllHWW00MnhGeUdEM29iOWNFZHJVY2JaSkNvYWhkdFNn?oc=5",
-     "publishedAt": "2026-11-06T08:00:00.000Z",
+     "outlet": "머니투데이",
+     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lV0pLRlU3d3VBVUxFOHhrVWNKVV9oNWNoT2NPNV9FNEFqeFRFS1I1UWdvVnQxT21zM2dlQ2xacDh2TElyMXRWUmtYMzJCZjFFSGV0NjNKZVhYUHFXNVdtWW1kQXZqN2hTMUHSAW9BVV95cUxNSnBvWG93MjhKbHVjekN5dXYxbUNjUUwyUFd0VmR6MGVEVzRQSWNEMFdGUk1fQWs0bTJwN3dnMHVJaXNLR2RmbjNLWmthVU9GUXZ5d0ZMRDlxNmxZeTd3dl90cnhYTzFxMjdRbEtiaXM?oc=5",
+     "publishedAt": "2026-11-07T08:00:00.000Z",
      "label": "pos",
      "score": 4,
      "reason": "",
@@ -715,10 +716,10 @@
   {
    "teamId": "LT",
    "teamName": "롯데",
-   "articleCount": 20,
+   "articleCount": 19,
    "countedArticles": 16,
    "singleTeamArticles": 16,
-   "multiTeamArticles": 4,
+   "multiTeamArticles": 3,
    "posArticles": 0,
    "negArticles": 0,
    "neuArticles": 16,
@@ -727,7 +728,7 @@
    "netScore": 0,
    "topPositiveKeywords": [],
    "topNegativeKeywords": [],
-   "summary": "단일 팀 기사 16건 기준 (긍정 0 · 부정 0). 여러 팀 언급 4건은 중립(참고).",
+   "summary": "단일 팀 기사 16건 기준 (긍정 0 · 부정 0). 여러 팀 언급 3건은 중립(참고).",
    "articles": [
     {
      "title": "감독 단장 다 바꾼 롯데, 배터리 코치는 일본에서? \"전 요미우리 사네마쓰 코치, 이승엽 전 감독 제안에 한국행\"",
@@ -814,22 +815,24 @@
   {
    "teamId": "NC",
    "teamName": "NC",
-   "articleCount": 12,
-   "countedArticles": 6,
-   "singleTeamArticles": 6,
-   "multiTeamArticles": 6,
+   "articleCount": 11,
+   "countedArticles": 8,
+   "singleTeamArticles": 8,
+   "multiTeamArticles": 3,
    "posArticles": 1,
-   "negArticles": 0,
-   "neuArticles": 5,
+   "negArticles": 1,
+   "neuArticles": 6,
    "positiveScore": 8,
-   "negativeScore": 0,
-   "netScore": 8,
+   "negativeScore": 2,
+   "netScore": 6,
    "topPositiveKeywords": [
     "끝내기",
     "역전승"
    ],
-   "topNegativeKeywords": [],
-   "summary": "단일 팀 기사 6건 기준 (긍정 1 · 부정 0). 여러 팀 언급 6건은 중립(참고). 긍정 키워드: 끝내기, 역전승.",
+   "topNegativeKeywords": [
+    "패배"
+   ],
+   "summary": "단일 팀 기사 8건 기준 (긍정 1 · 부정 1). 여러 팀 언급 3건은 중립(참고). 긍정 키워드: 끝내기, 역전승. 부정 키워드: 패배.",
    "articles": [
     {
      "title": "U23 야구대표팀, 세계선수권 쿠바와 첫 경기서 끝내기 역전승",
@@ -838,6 +841,16 @@
      "publishedAt": "2026-11-07T08:00:00.000Z",
      "label": "pos",
      "score": 8,
+     "reason": "",
+     "multiTeam": false
+    },
+    {
+     "title": "대통령이 시구하면 홈팀 패배? 한국시리즈 대통령 시구사(史)",
+     "outlet": "중앙일보",
+     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5wbERyQXhIZWtKUzBMSUdBNHJfSHQ4ZThYdDdWSVhEM3cwRnA2TGU1bl80LWlNcXhzTkdVT0ZnZF9ZSTNubC1LTDlLQUY5SHBxajRzMHB3?oc=5",
+     "publishedAt": "2026-11-06T08:00:00.000Z",
+     "label": "neg",
+     "score": -2,
      "reason": "",
      "multiTeam": false
     },
@@ -856,6 +869,16 @@
      "outlet": "중앙일보",
      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWVVlvUjQwNDR6WWJMWUVxejBnbTRJelNIelBka184bVRQcDR2MWsxRUhkblRnMlRyRHJlQ0hMNTFXbG9KR3c4S0t3OW0wU1ZRVXVnOXg0T0V0NGNmUVJBV0tR?oc=5",
      "publishedAt": "2026-11-08T08:00:00.000Z",
+     "label": "neu",
+     "score": 0,
+     "reason": "",
+     "multiTeam": false
+    },
+    {
+     "title": "안재석 접질린 발목에 '철렁'한 가슴…안현민도?→사령탑, 식은 땀 흘릴만 하네 [APBC]",
+     "outlet": "스포츠조선",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBPOXE4YmJzM3pFT3hRdHdlNkxtWlROSmltd0syNnFwTjV1LUFiRlk0UFlzOW5RbVI3UFUzbGhFVklVRDVONS10UThjcTFOeW9ycHowOENHWUdEczBfSnBvTWNHWDl3SWF4Sk83V09JX2oyY045dWpldmp2Ulp4UQ?oc=5",
+     "publishedAt": "2026-11-07T08:00:00.000Z",
      "label": "neu",
      "score": 0,
      "reason": "",
@@ -890,36 +913,16 @@
      "score": 0,
      "reason": "",
      "multiTeam": false
-    },
-    {
-     "title": "'LG 좌완' 4이닝 5K 무실점 막았는데…U-23 대표팀, 끝내기에 웃고 울었다 '日에 역전패'",
-     "outlet": "스포츠조선",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBjLU83UUx4T2g0XzZvaEwtcGd2SVJMU0FHQTBiMUpKTDZBeGRhdGhyQi1iMERxVlR0VjY3UkZvVUpmVTJvd3RPRHZZby1PZS1KeFRtWGNsTnlPdXZUanlRR1Z0QkZNbHlkNGtGN2s2Mkd5b21laXBGaWtfZWVWZw?oc=5",
-     "publishedAt": "2026-11-08T08:00:00.000Z",
-     "label": "neu",
-     "score": 0,
-     "reason": "",
-     "multiTeam": true
-    },
-    {
-     "title": "삼성, KS 1패 뒤 4연승 ‘가을야구 정복’…12년만에 왕좌 찾았다",
-     "outlet": "중앙일보",
-     "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1VWE1vaGJ1WThVaFhULVVlY0NESktpWHNyX2s5SlladHhnRFhUd1BzUnhtMTI5QXZBQXNod295d0lXamFES05NdWo3ZVhwckE3R2pBTmpn?oc=5",
-     "publishedAt": "2026-11-08T08:00:00.000Z",
-     "label": "neu",
-     "score": 0,
-     "reason": "",
-     "multiTeam": true
     }
    ]
   },
   {
    "teamId": "KT",
    "teamName": "KT",
-   "articleCount": 57,
+   "articleCount": 58,
    "countedArticles": 18,
    "singleTeamArticles": 18,
-   "multiTeamArticles": 39,
+   "multiTeamArticles": 40,
    "posArticles": 4,
    "negArticles": 5,
    "neuArticles": 9,
@@ -938,7 +941,7 @@
     "몰락",
     "좌절"
    ],
-   "summary": "단일 팀 기사 18건 기준 (긍정 4 · 부정 5). 여러 팀 언급 39건은 중립(참고). 긍정 키워드: 1위, 역대급, 승리, 터졌다. 부정 키워드: 실책, 4연패, 몰락, 좌절.",
+   "summary": "단일 팀 기사 18건 기준 (긍정 4 · 부정 5). 여러 팀 언급 40건은 중립(참고). 긍정 키워드: 1위, 역대급, 승리, 터졌다. 부정 키워드: 실책, 4연패, 몰락, 좌절.",
    "articles": [
     {
      "title": "90승 1위팀 충격 몰락, KS에서 이런 야구를…실책-실책-폭투→한 이닝 8실점 참사 '통합우승 의지 상실' [KS5]",
@@ -1026,23 +1029,23 @@
    "teamId": "HH",
    "teamName": "한화",
    "articleCount": 24,
-   "countedArticles": 18,
-   "singleTeamArticles": 18,
-   "multiTeamArticles": 6,
-   "posArticles": 4,
+   "countedArticles": 16,
+   "singleTeamArticles": 16,
+   "multiTeamArticles": 8,
+   "posArticles": 3,
    "negArticles": 0,
-   "neuArticles": 14,
-   "positiveScore": 16,
+   "neuArticles": 13,
+   "positiveScore": 14,
    "negativeScore": 0,
-   "netScore": 16,
+   "netScore": 14,
    "topPositiveKeywords": [
     "끝내기",
     "역전승",
-    "반등",
-    "복귀"
+    "복귀",
+    "홈런"
    ],
    "topNegativeKeywords": [],
-   "summary": "단일 팀 기사 18건 기준 (긍정 4 · 부정 0). 여러 팀 언급 6건은 중립(참고). 긍정 키워드: 끝내기, 역전승, 반등, 복귀.",
+   "summary": "단일 팀 기사 16건 기준 (긍정 3 · 부정 0). 여러 팀 언급 8건은 중립(참고). 긍정 키워드: 끝내기, 역전승, 복귀, 홈런.",
    "articles": [
     {
      "title": "'158㎞ 한화 파이어볼러가 막았다!' 韓 U-23 대표팀, 쿠바에 3-2 극적인 역전승... 8회말 밀어내기 끝내기→다음은 한일전",
@@ -1061,16 +1064,6 @@
      "publishedAt": "2026-11-06T08:00:00.000Z",
      "label": "pos",
      "score": 4,
-     "reason": "",
-     "multiTeam": false
-    },
-    {
-     "title": "이게 50%라고? \"160㎞ 던지겠는걸\"…이글스 우완 최고 마무리 반등 시작됐다 [미야자키 현장]",
-     "outlet": "조선일보",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMS14dS1JenZVbXdYT0lUV0pLM1FRdXRuNDNMOVdQb1dQUnN2dGRxMll1cG82eWZXaTBYeS1ZWWItOXVvV0hLOFFyREFtT3hvRlE4amkzYk0xeTRQYmc0NlZpQkhyY0IzbmRHQ2MwOGtXcnR0ak9iNFFqRDNOUGpiZkpXRQ?oc=5",
-     "publishedAt": "2026-11-08T08:00:00.000Z",
-     "label": "pos",
-     "score": 2,
      "reason": "",
      "multiTeam": false
     },
@@ -1095,16 +1088,6 @@
      "multiTeam": false
     },
     {
-     "title": "\"박재현 정도 해주면 좋은데\" 한화 '이 선수' 향한 평가는 변함없다…2년 차 시즌이 기대되는 이유 [오!쎈 미야자키]",
-     "outlet": "조선일보",
-     "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPV01DXzZmVUEyejQxdkdsRmdPSkdSYXp4clozcm95LWhCRGxQNnVSLXlLUEdETm9GMkc0MWl1MzRTaWMtNTEwcTJ1N1RHQ0JtYjdtMjJtMFJmX3lJbGlGdU5BM0JJZG5oMXFtMjlFWDJISkx0Mmt0dnA5VFpkWjhpUEtsWQ?oc=5",
-     "publishedAt": "2026-11-08T08:00:00.000Z",
-     "label": "neu",
-     "score": 0,
-     "reason": "",
-     "multiTeam": false
-    },
-    {
      "title": "한화 선수들 큰일났다…류지현 감독이 예고한 '공포의 1000개 데이' 뭐길래 [오!쎈 미야자키]",
      "outlet": "머니투데이",
      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pMGItbU9uN1hyRzFqcnBLZHBhanFoNFFuY2FUWDI4bDJGNkk3VXZtRVhiWGNrdjJULUV1WGY2dThHZUpzaGlhZGdjY3lqU055UmxhRTFuajV3MVRuNXlhZW1QZVdzZXNiQmfSAW9BVV95cUxPcUZSbHluRVY3cVk1Nk54cktCTGRrSm8xOGpGMXFFLUVMSzJPT01mZ19xZFotRWdaeDh3Q2RmQzdjRmRCNW5seVdvOWJleTJyM0JzV3dvaExDZGlfMnp0X05uRldJNmNZLWJhT3dFNVU?oc=5",
@@ -1119,6 +1102,26 @@
      "outlet": "SPOTV News",
      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12NHdGOEJ0WHNUcnktMjFiWUcta08wZkstOHd3Z3U0YVYzTTcwbVVoUEVwTDNxcGNIbFRZcnUzT0hMc0xlSEtOVWhwLVZqOG5NZ3lOSloyb3BPVVR4TWxPRVVaTDRRbkxrd1FFT1lBRFI?oc=5",
      "publishedAt": "2026-11-08T08:00:00.000Z",
+     "label": "neu",
+     "score": 0,
+     "reason": "",
+     "multiTeam": false
+    },
+    {
+     "title": "'한화의 노시환' MLB 차기 행선지 추가 초대박! 마이애미·신시내티 언급…\"훌륭한 장타력 갖췄어\"→헛스윙+송구 능력은 '우려'",
+     "outlet": "스포츠조선",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE92VlpWcEstaW1mWGhyakthUE1ORWplbmFCZjNRMnFtQ05hR2lmU0t6M1U4azRaeUZXTkNnVERKeFlQekZ6Vmx4RjlSdXdrdlhFbkdES1FUd2VJekxiN0JvN2hqeHNkM1dRaUFWa0o2Y3Z6RC14Y0xpY052UFU2Zw?oc=5",
+     "publishedAt": "2026-11-08T08:00:00.000Z",
+     "label": "neu",
+     "score": 0,
+     "reason": "",
+     "multiTeam": false
+    },
+    {
+     "title": "'허인서 대박' 한화, 포수 왕국으로 거듭나나…신임 사령탑 미소, \"굉장히 좋은 능력의 선수가 많더라\" [미야자키 현장]",
+     "outlet": "스포츠조선",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RelVvZnV6aVFoZnVtbEtIaGI1ZjQ5cFpsM1BvbUlFbDNZNG1DWmMzSGhxaGJoYTZTLWRSdldablBTbUFPNVI3MGRRTkR6dVBZOUk1LW5VYmtiMzdkSDlvOWY3aGU2dXpseG42b1VWU256M2d2YlViQW9Jd3d2QQ?oc=5",
+     "publishedAt": "2026-11-07T08:00:00.000Z",
      "label": "neu",
      "score": 0,
      "reason": "",
